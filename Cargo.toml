@@ -1,0 +1,26 @@
+[package]
+name = "bevy_fft_ocean"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97.1"
+exclude = ["/docs/"]
+description = "GPU deep-water waves, surface gradients and foam for Bevy"
+repository = "https://github.com/0xR9X/bevy_fft_ocean"
+license = "MIT"
+keywords = ["bevy", "ocean", "fft", "water", "gamedev"]
+categories = ["game-development", "graphics", "rendering"]
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = [
+    "std", "bevy_render", "bevy_core_pipeline"
+] }
+
+[dev-dependencies]
+half = "2.7"
+bevy = { version = "0.20.1", default-features = false, features = [
+    "default_app", "multi_threaded", "bevy_winit", "x11", "wayland",
+    "bevy_pbr", "keyboard", "png", "zstd_rust"
+] }
+
+[profile.dev]
+debug = 0
